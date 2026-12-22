@@ -9,7 +9,7 @@
 .links a[aria-current]{text-decoration:underline;text-underline-offset:7px;text-decoration-thickness:2px}
 .menu{display:none;min-height:44px;padding:0 20px;border:1px solid #5e8a74;border-radius:999px;background:none;color:#f4f2e6;font:600 15px Inter,sans-serif;cursor:pointer}
 .menu:focus-visible{outline:3px solid #6fbf94;outline-offset:3px}
-@media(max-width:940px){.menu{display:block}
+@media(max-width:1080px){.menu{display:block}
 .links{display:none;flex-basis:100%;flex-direction:column;align-items:stretch;margin-top:14px;border-top:1px solid #315646}
 .links.open{display:flex}.links a{min-height:50px;border-bottom:1px solid #1f4436;font-size:17px}}
 .cta{background:#e7eee5;color:#102b22;text-align:center;padding:clamp(56px,8vw,96px) clamp(20px,5vw,64px);font:400 18px/1.55 Inter,sans-serif}
