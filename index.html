@@ -3,21 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MOFU Health · Pet health app for dogs and cats</title>
-<meta name="description" content="More good tomorrows, together. Breed-aware AI chat, plus help for worrying moments. Available on the App Store for iPhone.">
-<meta property="og:title" content="MOFU Health">
-<meta property="og:description" content="More good tomorrows, together. For dogs and cats. Available on the App Store for iPhone.">
+<title>MOFU Health: dog and cat care app for iPhone</title>
+<meta name="description" content="Feeding schedules, pet sitter handovers, vaccine reminders and help when something seems off. MOFU is for the person who loves them most.">
+<link rel="canonical" href="https://mofuhealth.com/">
+<meta property="og:site_name" content="MOFU Health">
 <meta property="og:type" content="website">
+<meta property="og:title" content="MOFU Health: dog and cat care app for iPhone">
+<meta property="og:description" content="Feeding schedules, pet sitter handovers, vaccine reminders and help when something seems off. MOFU is for the person who loves them most.">
+<meta property="og:url" content="https://mofuhealth.com/">
+<meta property="og:image" content="https://mofuhealth.com/images/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A pug and a Siamese cat, with the words For the person who loves them most">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "MOFU Health", "operatingSystem": "iOS", "applicationCategory": "HealthApplication", "url": "https://mofuhealth.com/", "installUrl": "https://apps.apple.com/app/id6782895396", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is MOFU Health free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The Free plan is free forever and needs no payment. MOFU Pro is optional."}}, {"@type": "Question", "name": "How does the Pro trial work?", "acceptedAnswer": {"@type": "Answer", "text": "It starts only when you choose Pro and confirm on Apple’s purchase screen. It is free for 7 days. From day 8 you pay monthly unless you cancel at least 24 hours before the trial ends. The free trial can be used once."}}, {"@type": "Question", "name": "Does MOFU replace a vet?", "acceptedAnswer": {"@type": "Answer", "text": "No. MOFU gives general information. If your pet is unwell or it is an emergency, contact a vet."}}, {"@type": "Question", "name": "Where can I get it?", "acceptedAnswer": {"@type": "Answer", "text": "MOFU Health is available now for iPhone. Get it on the App Store."}}, {"@type": "Question", "name": "Is MOFU for dogs and cats?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can add both, with a separate profile for each pet."}}, {"@type": "Question", "name": "Does my pet sitter need the app?", "acceptedAnswer": {"@type": "Answer", "text": "No. MOFU makes a PDF guide that you send by Messages, Mail or WhatsApp. Your sitter just opens it."}}]}</script>
 <meta name="theme-color" content="#102b22">
 <link rel="icon" type="image/png" sizes="64x64" href="images/icon-pets-64.png">
 <link rel="apple-touch-icon" href="images/icon-pets-180.png">
 <style>
-@font-face{font-family:'Lora';src:url(fonts/lora.woff) format('woff');font-style:normal;font-weight:400 700;font-display:swap}
-@font-face{font-family:'Lora';src:url(fonts/lora-italic.woff) format('woff');font-style:italic;font-weight:400 700;font-display:swap}
-@font-face{font-family:'Inter';src:url(fonts/inter-400.woff) format('woff');font-style:normal;font-weight:400;font-display:swap}
-@font-face{font-family:'Inter';src:url(fonts/inter-500.woff) format('woff');font-style:normal;font-weight:500;font-display:swap}
-@font-face{font-family:'Inter';src:url(fonts/inter-600.woff) format('woff');font-style:normal;font-weight:600;font-display:swap}
-@font-face{font-family:'Inter';src:url(fonts/inter-700.woff) format('woff');font-style:normal;font-weight:700;font-display:swap}
+@font-face{font-family:'Lora';src:url(fonts/lora.woff2) format('woff2'),url(fonts/lora.woff) format('woff');font-style:normal;font-weight:400 700;font-display:swap}
+@font-face{font-family:'Lora';src:url(fonts/lora-italic.woff2) format('woff2'),url(fonts/lora-italic.woff) format('woff');font-style:italic;font-weight:400 700;font-display:swap}
+@font-face{font-family:'Inter';src:url(fonts/inter-400.woff2) format('woff2'),url(fonts/inter-400.woff) format('woff');font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:'Inter';src:url(fonts/inter-500.woff2) format('woff2'),url(fonts/inter-500.woff) format('woff');font-style:normal;font-weight:500;font-display:swap}
+@font-face{font-family:'Inter';src:url(fonts/inter-600.woff2) format('woff2'),url(fonts/inter-600.woff) format('woff');font-style:normal;font-weight:600;font-display:swap}
+@font-face{font-family:'Inter';src:url(fonts/inter-700.woff2) format('woff2'),url(fonts/inter-700.woff) format('woff');font-style:normal;font-weight:700;font-display:swap}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;background:#102b22}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 body{margin:0}
@@ -25,156 +35,100 @@ a{color:#2c7550}a:hover{color:#102b22}
 a:focus-visible,summary:focus-visible{outline:3px solid #6fbf94;outline-offset:3px}
 summary{cursor:pointer}
 </style>
+<link rel="stylesheet" href="/assets/chrome.css">
 </head>
 <body>
 <div style="font-family: Inter, sans-serif; background: #f8f9f3; color: #102b22; line-height: 1.55; overflow: hidden">
 
-<header id="top" style="background: #102b22; color: #f4f2e6; padding: 20px clamp(20px, 5vw, 64px)">
-<nav aria-label="Main" style="max-width: 1160px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px">
-<img width="1460" height="228" src="images/logo-cream.webp" alt="MOFU Health" style="width: 190px; height: auto">
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 28px; font-size: 15px; font-weight: 500">
-<a href="#features" style="color: #f4f2e6; text-decoration: none; display: inline-flex; align-items: center; min-height: 44px">Features</a>
-<a href="#family" style="color: #f4f2e6; text-decoration: none; display: inline-flex; align-items: center; min-height: 44px">Your family</a>
-<a href="#plans" style="color: #f4f2e6; text-decoration: none; display: inline-flex; align-items: center; min-height: 44px">Plans</a>
-<a href="#questions" style="color: #f4f2e6; text-decoration: none; display: inline-flex; align-items: center; min-height: 44px">Questions</a>
-<a href="https://www.instagram.com/mofuhealth/" aria-label="MOFU Health on Instagram" style="display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px"><img width="96" height="96" src="images/instagram-white.png" alt="Instagram" style="width: 26px; height: 26px"></a>
+<header class="top">
+<nav aria-label="Main">
+<a class="logo" href="/"><img width="1460" height="228" src="/images/logo-cream.webp" alt="MOFU Health home"></a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="links">Menu</button>
+<div class="links" id="links">
+<a href="/" aria-current="page">Home</a>
+<a href="/#features">Features</a>
+<a href="/guides/">Pet Guides</a>
+<a href="/pet-sitter-guide">Pet Sitter Guide</a>
+<a href="/#plans">Plans</a>
+<a href="/support">Support</a>
 </div>
 </nav>
+<script>{const b=document.querySelector('.menu'),l=document.getElementById('links'),s=o=>{l.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.textContent=o?'Close':'Menu'};b.onclick=()=>s(!l.classList.contains('open'));l.onclick=()=>s(false)}</script>
 </header>
 
 <section style="background: #102b22; color: #f4f2e6; padding: clamp(24px, 5vw, 56px) clamp(20px, 5vw, 64px) clamp(40px, 6vw, 80px)">
 <div style="max-width: 1160px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: 48px">
 <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 24px">
 <div style="font-size: 13px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: #a9d9bb">For dogs and cats</div>
-<h1 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: clamp(44px, 6.2vw, 76px); line-height: 1.07; letter-spacing: -1.5px">More good tomorrows, <em style="font-weight: 500; color: #a9d9bb">together.</em></h1>
-<p style="margin: 0; max-width: 460px; font-size: clamp(18px, 2vw, 22px); color: #c4d8ca">Breed-aware AI chat, plus help for worrying moments.</p>
+<h1 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: clamp(44px, 6.2vw, 76px); line-height: 1.07; letter-spacing: -1.5px">For the person who <em style="font-weight: 500; color: #a9d9bb">loves them most.</em></h1>
+<p style="margin: 0; max-width: 460px; font-size: clamp(18px, 2vw, 22px); color: #c4d8ca">Everything you do for your dog or cat, in one calm place. Feeding, sitters, vaccines, and help when something seems off.</p>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px">
-<a href="https://apps.apple.com/gb/app/mofu-health/id6782895396" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 28px; border-radius: 999px; background: #f4f2e6; color: #102b22; font-weight: 600; text-decoration: none">Available on the App Store</a>
+<a href="https://apps.apple.com/app/id6782895396" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 28px; border-radius: 999px; background: #f4f2e6; color: #102b22; font-weight: 600; text-decoration: none">Download free on iPhone</a>
 <a href="#features" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 24px; border-radius: 999px; border: 1px solid #5e8a74; color: #f4f2e6; font-weight: 500; text-decoration: none">See what’s inside</a>
 </div>
 </div>
 <div style="flex: 1 1 420px; min-width: 0; max-width: 600px; margin: 0 auto">
 <div style="position: relative; width: 100%; aspect-ratio: 10 / 12.6; overflow: hidden; border-radius: 36px; background: radial-gradient(circle at 50% 34%, #2b5a45 0%, #17382c 52%, #0c231b 100%)">
 <img width="1085" height="2013" src="images/phone-today.webp" alt="MOFU Health home screen with quick help buttons" style="position: absolute; left: 9%; top: -1%; width: 82%; height: auto">
-<img width="1449" height="1302" loading="lazy" src="images/photo-family.webp" alt="A man cuddling a pug and a Siamese cat" style="position: absolute; left: 0; bottom: -1%; width: 100%; height: auto">
+<img width="1449" height="1302" src="images/photo-family.webp" srcset="images/photo-family-800.webp 800w, images/photo-family.webp 1449w" sizes="(max-width: 700px) 92vw, 560px" alt="A man cuddling a pug and a Siamese cat" style="position: absolute; left: 0; bottom: -1%; width: 100%; height: auto">
 </div>
 </div>
 </div>
 </section>
 
-<section id="features" style="padding: clamp(56px, 8vw, 104px) clamp(20px, 5vw, 64px)">
-<div style="max-width: 1160px; margin: 0 auto; display: flex; flex-direction: column; gap: 44px">
-<h2 style="margin: 0; text-align: center; font-family: Lora, serif; font-weight: 600; font-size: clamp(32px, 4vw, 48px); line-height: 1.15">Help for worrying moments, <em style="font-weight: 500; color: #2c7550">free.</em></h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px">
-<div style="background: #ffffff; border: 1px solid #e0e6dc; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-<svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#2c7550" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M9.6 9.4a2.5 2.5 0 1 1 3.4 2.3c-.7.3-1 .8-1 1.5v.4M12 16.8v.1"></path></svg>
-<h3 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: 21px">Is this normal?</h3>
-<p style="margin: 0; color: #4c6455">A few quick questions about what you are noticing.</p>
-</div>
-<div style="background: #ffffff; border: 1px solid #e0e6dc; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-<svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#a4492f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4 2.8 19.5h18.4L12 4ZM12 10v4.5M12 17v.1"></path></svg>
-<h3 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: 21px">Poison checker</h3>
-<p style="margin: 0; color: #4c6455">Search foods, plants and medicines.</p>
-</div>
-<div style="background: #ffffff; border: 1px solid #e0e6dc; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-<svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#a4492f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 5.8v5.4c0 4.4 3 8 7 9.8 4-1.8 7-5.400 7-9.800V5.800L12 3ZM12 8.500v6M9 11.500h6"></path></svg>
-<h3 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: 21px">Emergency vet</h3>
-<p style="margin: 0; color: #4c6455">A shortcut right on your home screen.</p>
-</div>
-<div style="background: #ffffff; border: 1px solid #e0e6dc; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-<svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#2c7550" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6 7 7M17 17l1.4 1.4M18.4 5.6 17 7M7 17l-1.4 1.4"></path></svg>
-<h3 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: 21px">Daily health tip</h3>
-<p style="margin: 0; color: #4c6455">One a day, for your pet’s stage of life.</p>
-</div>
-</div>
-</div>
-</section>
-
-<section style="background: #e7eee5; padding: clamp(48px, 7vw, 88px) clamp(20px, 5vw, 64px)">
-<div style="max-width: 1060px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 40px">
-<div style="flex: 1 1 340px; min-width: 0; max-width: 470px">
-<img width="1085" height="2013" loading="lazy" src="images/phone-poison.webp" alt="Poison checker screen listing foods, plants and medicines for cats" style="display: block; width: 100%; height: auto">
-</div>
-<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
-<div style="font-size: 13px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: #2c7550">Poison checker</div>
-<h2 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: clamp(36px, 4.6vw, 56px); line-height: 1.1">Eaten something? <em style="font-weight: 500; color: #2c7550">Check it.</em></h2>
-<p style="margin: 0; max-width: 440px; font-size: 19px; color: #405949">Search foods, plants and medicines, with separate lists for dogs and cats.</p>
-<p style="margin: 0; max-width: 440px; font-weight: 600">If you think your pet has been poisoned, contact a vet straight away.</p>
+<section id="features" style="background: #e7eee5; padding: clamp(48px, 7vw, 88px) clamp(20px, 5vw, 64px)">
+<div style="max-width: 1060px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 40px 56px">
+<div style="flex: 1 1 340px; min-width: 0; max-width: 430px"><img width="1085" height="2013" loading="lazy" src="images/phone-care.webp" alt="Care checklist with vaccines, flea and worming dates" style="display: block; width: 100%; height: auto"></div>
+<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 18px">
+<div style="font-size: 13px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: #2c7550">Every day</div>
+<h2 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: clamp(34px, 4.2vw, 52px); line-height: 1.12">Never wonder “did anyone <em style="font-weight: 500; color: #2c7550">feed her?”</em> again.</h2>
+<p style="margin: 0; max-width: 460px; font-size: 19px; color: #405949">Set Bella’s meals once and tick each one when it’s done, so you always know when she last ate. Vaccine and medication reminders arrive on time.</p>
 </div>
 </div>
 </section>
 
 <section style="padding: clamp(48px, 7vw, 88px) clamp(20px, 5vw, 64px)">
-<div style="max-width: 1060px; margin: 0 auto; display: flex; flex-wrap: wrap-reverse; align-items: center; justify-content: center; gap: 40px">
-<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
-<div style="font-size: 13px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: #2c7550">Symptom checks</div>
-<h2 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: clamp(36px, 4.6vw, 56px); line-height: 1.1">Is this <em style="font-weight: 500; color: #2c7550">normal?</em></h2>
-<p style="margin: 0; max-width: 440px; font-size: 19px; color: #405949">Pick what you are noticing and answer a few quick questions. MOFU helps you decide whether your pet needs a vet now, soon, or can be watched at home.</p>
+<div style="max-width: 1060px; margin: 0 auto; display: flex; flex-wrap: wrap-reverse; align-items: center; justify-content: center; gap: 40px 56px">
+<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 18px">
+<div style="font-size: 13px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: #2c7550">When you’re away</div>
+<h2 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: clamp(34px, 4.2vw, 52px); line-height: 1.12">Going away? Hand over everything <em style="font-weight: 500; color: #2c7550">in one tap.</em></h2>
+<p style="margin: 0; max-width: 460px; font-size: 19px; color: #405949">Food, medicines, your vet’s number and their little routines, in one guide your sitter can open on their phone.</p>
+<a href="/pet-sitter-guide" style="font-size: 17px; font-weight: 600; padding: 10px 0">Try the free Pet Sitter Guide</a>
 </div>
-<div style="flex: 1 1 340px; min-width: 0; max-width: 470px">
-<img width="1085" height="2013" loading="lazy" src="images/phone-normal.webp" alt="Symptom list screen titled Is This Normal" style="display: block; width: 100%; height: auto">
-</div>
+<div style="flex: 1 1 340px; min-width: 0; max-width: 470px"><div style="background: #ffffff; border: 1px solid #e0e6dc; border-radius: 28px; padding: 30px 30px 20px; font-size: 16px"><div style="font-size: 14px; color: #4c6455">Example</div><div style="font-family: Lora, serif; font-weight: 600; font-size: 28px; margin-bottom: 14px">Bella’s care guide</div><div style="display: flex; gap: 14px; padding: 12px 0; border-top: 1px solid #e0e6dc"><b style="flex: 0 0 92px; font-weight: 600">Food</b><span style="color: #405949">One cup at 8 am and 6 pm</span></div><div style="display: flex; gap: 14px; padding: 12px 0; border-top: 1px solid #e0e6dc"><b style="flex: 0 0 92px; font-weight: 600">Medicine</b><span style="color: #405949">Half a tablet with dinner</span></div><div style="display: flex; gap: 14px; padding: 12px 0; border-top: 1px solid #e0e6dc"><b style="flex: 0 0 92px; font-weight: 600">Vet</b><span style="color: #405949">Name, phone and address</span></div><div style="display: flex; gap: 14px; padding: 12px 0; border-top: 1px solid #e0e6dc"><b style="flex: 0 0 92px; font-weight: 600">Walks</b><span style="color: #405949">Morning and evening, on the lead</span></div><div style="display: flex; gap: 14px; padding: 12px 0; border-top: 1px solid #e0e6dc"><b style="flex: 0 0 92px; font-weight: 600">Routine</b><span style="color: #405949">Sleeps at the foot of the bed</span></div></div></div>
 </div>
 </section>
 
 <section style="background: #102b22; color: #f4f2e6; padding: clamp(48px, 7vw, 88px) clamp(20px, 5vw, 64px)">
-<div style="max-width: 1060px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 40px">
-<div style="flex: 1 1 340px; min-width: 0; max-width: 470px">
-<img width="1085" height="2013" loading="lazy" src="images/phone-today.webp" alt="Home screen showing two pets and a daily health note" style="display: block; width: 100%; height: auto">
-</div>
-<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
-<div style="font-size: 13px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: #a9d9bb">Fu’s note</div>
-<h2 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: clamp(36px, 4.6vw, 56px); line-height: 1.1">Advice made for <em style="font-weight: 500; color: #a9d9bb">your pet.</em></h2>
-<p style="margin: 0; max-width: 440px; font-size: 19px; color: #c4d8ca">A daily health tip for their stage of life, right where you start your day.</p>
+<div style="max-width: 1060px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 40px 56px">
+<div style="flex: 1 1 400px; min-width: 0; max-width: 560px; display: flex"><div style="flex: 1 1 0; min-width: 0"><img width="1085" height="2013" loading="lazy" src="images/phone-poison.webp" alt="Poison checker listing foods, plants and medicines" style="display: block; width: 100%; height: auto"></div><div style="flex: 1 1 0; min-width: 0"><img width="1085" height="2013" loading="lazy" src="images/phone-normal.webp" alt="List of symptoms to check, titled Is This Normal" style="display: block; width: 100%; height: auto"></div></div>
+<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 18px">
+<div style="font-size: 13px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: #a9d9bb">When you’re worried</div>
+<h2 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: clamp(34px, 4.2vw, 52px); line-height: 1.12">Is this serious? <em style="font-weight: 500; color: #a9d9bb">Know what to watch.</em></h2>
+<p style="margin: 0; max-width: 460px; font-size: 19px; color: #c4d8ca">Check what they ate, log what you see, and know when it’s time to call the vet. Emergency vet shortcut included.</p>
 </div>
 </div>
 </section>
 
 <section style="padding: clamp(48px, 7vw, 88px) clamp(20px, 5vw, 64px)">
-<div style="max-width: 1160px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 24px">
-<div style="background: #e7eee5; border-radius: 32px; overflow: hidden; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 44px 24px 0; gap: 12px">
-<h2 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: clamp(30px, 3.4vw, 40px); line-height: 1.15">Stay on top<br><em style="font-weight: 500; color: #2c7550">of vaccines.</em></h2>
-<p style="margin: 0; font-size: 18px; color: #405949">Flea, worming and vaccine care in one list.</p>
-<div style="width: 100%; max-width: 440px; height: 520px; overflow: hidden">
-<img width="1085" height="2013" loading="lazy" src="images/phone-care.webp" alt="Preventive care checklist screen" style="display: block; width: 100%; height: auto">
+<div style="max-width: 1060px; margin: 0 auto; display: flex; flex-wrap: wrap-reverse; align-items: center; justify-content: center; gap: 40px 56px">
+<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 18px">
+<div style="font-size: 13px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: #2c7550">Every good year</div>
+<h2 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: clamp(34px, 4.2vw, 52px); line-height: 1.12">Remember <em style="font-weight: 500; color: #2c7550">every good year.</em></h2>
+<p style="margin: 0; max-width: 460px; font-size: 19px; color: #405949">Birthdays, first walks, weight and favourite moments, kept together.</p>
 </div>
-</div>
-<div style="background: #e7eee5; border-radius: 32px; overflow: hidden; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 44px 24px 0; gap: 12px">
-<h2 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: clamp(30px, 3.4vw, 40px); line-height: 1.15">Good habits,<br><em style="font-weight: 500; color: #2c7550">step by step.</em></h2>
-<p style="margin: 0; font-size: 18px; color: #405949">Training guides for dogs and cats.</p>
-<div style="width: 100%; max-width: 440px; height: 520px; overflow: hidden">
-<img width="1085" height="2013" loading="lazy" src="images/phone-training.webp" alt="Training guides screen" style="display: block; width: 100%; height: auto">
-</div>
-</div>
+<div style="flex: 1 1 440px; min-width: 0"><div style="position: relative; width: 100%; aspect-ratio: 10 / 7.4; overflow: hidden; border-radius: 36px; background: radial-gradient(circle at 50% 40%, #2b5a45 0%, #17382c 55%, #0c231b 100%)"><img width="1449" height="672" loading="lazy" src="images/photo-pets.webp" alt="A pug and a Siamese cat resting on a blanket" style="position: absolute; left: 0; bottom: -1%; width: 100%; height: auto"></div></div>
 </div>
 </section>
 
-<section style="background: #0c231b; color: #f4f2e6; padding: clamp(64px, 9vw, 120px) clamp(20px, 5vw, 64px); text-align: center">
-<div style="max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 20px">
-<svg aria-hidden="true" width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#a9d9bb" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4c-4.700 0-8.500 3.100-8.500 7 0 2 1 3.800 2.600 5L5 20l4.300-2.300c.9.200 1.800.3 2.700.3 4.700 0 8.500-3.100 8.500-7S16.700 4 12 4Z"></path></svg>
-<h2 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: clamp(36px, 5vw, 60px); line-height: 1.12">Questions about your pet?<br><em style="font-weight: 500; color: #a9d9bb">Ask MOFU.</em></h2>
-<p style="margin: 0; font-size: 20px; color: #c4d8ca">Breed-aware AI chat. 10 free messages a month, unlimited with Pro.</p>
+<section class="books" id="mofu-health-guides"><div>
+<h2>MOFU Health Guides</h2>
+<p class="intro">MOFU is more than an app. Use the app every day, share a free Pet Sitter Guide when you go away, and keep these books close for everything in between.</p>
+<div class="pair">
+<article><div class="cover"><img width="720" height="931" loading="lazy" src="/images/book-puppy.webp" alt="Cover of The Puppy Playbook by MOFU Health"></div><h3>Puppy Health Guide</h3><p class="name">The Puppy Playbook</p><p class="txt">Give your puppy a healthy start. From the first week home to adolescence: vet care, feeding, house training, socialisation and everyday care, with worksheets to fill in as they grow.</p><a class="buy" href="https://www.amazon.com/dp/B0HX4PB8NC" target="_blank" rel="noopener">Buy on Amazon<span class="sr">: Puppy Health Guide, opens in a new tab</span></a></article>
+<article><div class="cover"><img width="720" height="931" loading="lazy" src="/images/book-senior.webp" alt="Cover of The Senior Dog Health Playbook by MOFU Health"></div><h3>Senior Dog Health Guide</h3><p class="name">The Senior Dog Health Playbook</p><p class="txt">Help your older dog enjoy their best years. Preventative care and screening, nutrition, joints, brain health and comfort at home, with simple trackers for the changes that come with age.</p><a class="buy" href="https://www.amazon.com/dp/B0HWZKJ762" target="_blank" rel="noopener">Buy on Amazon<span class="sr">: Senior Dog Health Guide, opens in a new tab</span></a></article>
 </div>
-</section>
-
-<section id="family" style="padding: clamp(56px, 8vw, 104px) clamp(20px, 5vw, 64px)">
-<div style="max-width: 1160px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: 48px">
-<div style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
-<h2 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: clamp(34px, 3.8vw, 48px); line-height: 1.15">For the family<br>members that never<br><em style="font-weight: 500; color: #2c7550">stop loving you.</em></h2>
-<p style="margin: 0; font-size: 20px; color: #405949">Every pet, all in one place.</p>
-<div style="margin-top: 12px; background: #ffffff; border: 1px solid #e0e6dc; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; align-items: flex-start; gap: 10px">
-<span style="padding: 4px 14px; border-radius: 999px; background: #dcebdf; color: #1f5a3c; font-size: 13px; font-weight: 600">Coming soon</span>
-<h3 style="margin: 0; font-family: Lora, serif; font-weight: 600; font-size: 24px">MOFU Community</h3>
-<p style="margin: 0; color: #4c6455">Post pictures of your puppy and share little moments with people who love pets as much as you do.</p>
-</div>
-</div>
-<div style="flex: 1 1 440px; min-width: 0">
-<div style="position: relative; width: 100%; aspect-ratio: 10 / 7.4; overflow: hidden; border-radius: 36px; background: radial-gradient(circle at 50% 40%, #2b5a45 0%, #17382c 55%, #0c231b 100%)">
-<img width="1449" height="672" loading="lazy" src="images/photo-pets.webp" alt="A pug and a Siamese cat resting on a blanket" style="position: absolute; left: 0; bottom: -1%; width: 100%; height: auto">
-</div>
-</div>
-</div>
-</section>
+</div></section>
 
 <section id="plans" style="background: #e7eee5; padding: clamp(56px, 8vw, 104px) clamp(20px, 5vw, 64px)">
 <div style="max-width: 940px; margin: 0 auto; display: flex; flex-direction: column; gap: 44px">
@@ -217,7 +171,7 @@ summary{cursor:pointer}
 
 <section id="questions" style="padding: clamp(56px, 8vw, 104px) clamp(20px, 5vw, 64px)">
 <div style="max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px">
-<h2 style="margin: 0 0 20px; text-align: center; font-family: Lora, serif; font-weight: 600; font-size: clamp(32px, 4vw, 48px)">Questions</h2>
+<h2 style="margin: 0 0 20px; text-align: center; font-family: Lora, serif; font-weight: 600; font-size: clamp(32px, 4vw, 48px)">Frequently Asked Questions</h2>
 <details style="background: #ffffff; border: 1px solid #e0e6dc; border-radius: 18px; padding: 8px 24px">
 <summary style="min-height: 44px; line-height: 44px; font-weight: 600">Is MOFU Health free?</summary>
 <p style="margin: 8px 0 14px; color: #405949">Yes. The Free plan is free forever and needs no payment. MOFU Pro is optional.</p>
@@ -232,22 +186,29 @@ summary{cursor:pointer}
 </details>
 <details style="background: #ffffff; border: 1px solid #e0e6dc; border-radius: 18px; padding: 8px 24px">
 <summary style="min-height: 44px; line-height: 44px; font-weight: 600">Where can I get it?</summary>
-<p style="margin: 8px 0 14px; color: #405949">MOFU Health is available now for iPhone. <a href="https://apps.apple.com/gb/app/mofu-health/id6782895396" style="color: #1f5a3c; font-weight: 600">Get it on the App Store</a>.</p>
+<p style="margin: 8px 0 14px; color: #405949">MOFU Health is available now for iPhone. <a href="https://apps.apple.com/app/id6782895396" style="color: #1f5a3c; font-weight: 600">Get it on the App Store</a>.</p>
+</details>
+<details style="background: #ffffff; border: 1px solid #e0e6dc; border-radius: 18px; padding: 8px 24px">
+<summary style="min-height: 44px; line-height: 44px; font-weight: 600">Is MOFU for dogs and cats?</summary>
+<p style="margin: 8px 0 14px; color: #405949">Yes. You can add both, with a separate profile for each pet.</p>
+</details>
+<details style="background: #ffffff; border: 1px solid #e0e6dc; border-radius: 18px; padding: 8px 24px">
+<summary style="min-height: 44px; line-height: 44px; font-weight: 600">Does my pet sitter need the app?</summary>
+<p style="margin: 8px 0 14px; color: #405949">No. MOFU makes a PDF guide that you send by Messages, Mail or WhatsApp. Your sitter just opens it.</p>
 </details>
 </div>
 </section>
 
-<footer style="background: #102b22; color: #f4f2e6; padding: clamp(48px, 7vw, 80px) clamp(20px, 5vw, 64px)">
-<div style="max-width: 1160px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px">
-<img width="1460" height="228" loading="lazy" src="images/logo-cream.webp" alt="MOFU Health" style="width: 220px; height: auto">
-<p style="margin: 0; font-family: Lora, serif; font-style: italic; font-size: 22px; color: #a9d9bb">More good tomorrows, together.</p>
-<p style="margin: 0; max-width: 560px; font-size: 14px; color: #c4d8ca">MOFU Health gives general information and does not replace a vet. In an emergency, contact a vet straight away.</p>
-<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 14px">
-<a href="https://apps.apple.com/gb/app/mofu-health/id6782895396" style="display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 28px; border-radius: 999px; background: #f4f2e6; color: #102b22; font-size: 15px; font-weight: 600; text-decoration: none">Download on the App Store</a>
-<a href="https://www.instagram.com/mofuhealth/" style="display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 28px; border-radius: 999px; border: 1px solid #5e8a74; color: #f4f2e6; font-size: 15px; font-weight: 600; text-decoration: none"><img width="96" height="96" loading="lazy" src="images/instagram-white.png" alt="" style="width: 22px; height: 22px; margin-right: 12px">Follow us on Instagram</a>
+<section class="cta"><h2>A little more peace of mind for every pet parent.</h2><p>Everyday care, sitter handovers and help for worrying moments, in one calm place. Free on iPhone.</p><a href="https://apps.apple.com/app/id6782895396">Download on the App Store</a></section>
+<aside class="legalnote" aria-label="Disclaimer"><p><strong>MOFU is a pet wellness companion, not a veterinary service.</strong> It gives general information and does not replace professional veterinary advice, diagnosis or treatment. If your pet is unwell or it is an emergency, contact a vet straight away.</p></aside>
+<footer class="foot">
+<div class="cols">
+<div class="brand"><img width="1460" height="228" loading="lazy" src="/images/logo-cream.webp" alt="MOFU Health"><p>More good tomorrows together.</p></div>
+<div><h2>Explore</h2><ul><li><a href="/#features">Features</a></li><li><a href="/guides/">Pet Guides</a></li><li><a href="/pet-sitter-guide">Pet Sitter Guide</a></li><li><a href="/#plans">Plans</a></li></ul></div>
+<div><h2>Help</h2><ul><li><a href="/#questions">FAQs</a></li><li><a href="/support">Support</a></li><li><a href="mailto:info@mofuhealth.com">Contact</a></li></ul></div>
+<div><h2>Legal and social</h2><ul><li><a href="/privacy">Privacy Policy</a></li><li><a href="/terms">Terms &amp; Conditions</a></li><li><a href="https://www.instagram.com/mofuhealth/"><img width="96" height="96" loading="lazy" src="/images/instagram-white.png" alt="">Instagram</a></li></ul></div>
 </div>
-<p style="margin: 0; font-size: 14px; color: #c4d8ca; display: flex; flex-wrap: wrap; justify-content: center; column-gap: 22px"><a href="mailto:info@mofuhealth.com" style="color: #a9d9bb; text-decoration: underline; padding: 8px 2px; display: inline-block">info@mofuhealth.com</a><a href="https://mofu-backend-production.up.railway.app/privacy" style="color: #a9d9bb; text-decoration: underline; padding: 8px 2px; display: inline-block">Privacy Policy</a><a href="https://mofu-backend-production.up.railway.app/terms" style="color: #a9d9bb; text-decoration: underline; padding: 8px 2px; display: inline-block">Terms</a><a href="https://mofu-backend-production.up.railway.app/support" style="color: #a9d9bb; text-decoration: underline; padding: 8px 2px; display: inline-block">Support</a></p>
-</div>
+<p class="copy">© 2026 MOFU Health. All rights reserved.</p>
 </footer>
 
 </div>
