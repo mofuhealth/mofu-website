@@ -50,3 +50,9 @@ details p{margin:4px 0 14px;color:#405949}
 .legal table{width:100%;border-collapse:collapse;margin:0 0 20px;font-size:15px}
 .legal th,.legal td{text-align:left;vertical-align:top;padding:9px 10px 9px 0;border-bottom:1px solid #d5ddd1;overflow-wrap:anywhere}
 .legal em{font-style:normal;font-weight:600}
+.appbox{display:grid;grid-template-columns:64px 1fr auto;gap:8px 20px;align-items:center;margin:48px 0 0;padding:24px 26px;border-radius:24px;background:#e7eee5;border:1px solid #cfdccd}
+.appbox img{width:64px;height:64px;border-radius:15px}
+.appbox h2{margin:0;font-size:21px;line-height:1.25}.appbox p{margin:6px 0 0;font-size:16px;line-height:1.5;color:#33493e}
+.appbox a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;background:#102b22;color:#f4f2e6;font-weight:600;font-size:16px;text-decoration:none;white-space:nowrap}
+.appbox a:hover{background:#1f5a3c;color:#fff}
+@media(max-width:640px){.appbox{grid-template-columns:52px 1fr;padding:22px 20px}.appbox img{width:52px;height:52px;border-radius:12px;align-self:start}.appbox a{grid-column:1/-1;margin-top:10px}}
