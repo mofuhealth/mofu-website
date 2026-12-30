@@ -43,6 +43,7 @@ details p{margin:4px 0 14px;color:#405949}
 .cards a{flex:1;background:#fff;border:1px solid #e0e6dc;border-radius:24px;padding:26px;text-decoration:none;color:#102b22}
 .cards a:hover{border-color:#2c7550}
 .cards b{display:block;font:600 22px/1.2 Lora,serif;margin-bottom:8px}.cards span{color:#4c6455;font-size:16px}
+main .sub{margin:-4px 0 18px;color:#4c6455}
 .more{margin-top:44px}.more h2{margin-top:0}
 .legal h2{font-size:23px;margin-top:36px}.legal h3{font-size:19px}.legal{font-size:16px}
 .legal .meta{font-size:14px;color:#4c6455;padding-bottom:18px;margin-bottom:28px;border-bottom:1px solid #d5ddd1}
