@@ -46,5 +46,8 @@
 .books .txt{margin:14px 0 26px;color:#405949;max-width:400px}
 .books .buy{margin-top:auto;display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 34px;border-radius:999px;background:#102b22;color:#f4f2e6;font-weight:600;font-size:16px;text-decoration:none}
 .books .buy:hover{background:#1f5a3c}.books .buy:focus-visible{outline:3px solid #2c7550;outline-offset:3px}
+.books .buys{margin-top:auto;display:flex;flex-direction:column;gap:10px;width:100%;max-width:320px}.books .buys .buy{margin-top:0;padding:0 24px}
+.books .buy.alt{background:transparent;color:#102b22;border:2px solid #102b22}.books .buy.alt:hover{background:#e7eee5}
+.books .bundle{margin:28px 0 0;text-align:center;font-size:17px;color:#c4d8ca}.books .bundle a{color:#f4f2e6;font-weight:600;text-underline-offset:3px}.books .bundle a:hover{color:#fff}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 @media(max-width:760px){.books .pair{grid-template-columns:1fr}.books article{padding:30px 22px}}
